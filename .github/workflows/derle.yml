@@ -90,3 +90,4 @@ jobs:
           files: |
             cikti/lootix.apk
             cikti/latest.json
+            cikti/lootix-play.aab
