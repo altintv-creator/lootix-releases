@@ -1,2 +1,2 @@
-karakter_kaykit Knight
-Knight katman=esya
+karakter_kaykit Barbarian-esya
+Barbarian katman=esya
