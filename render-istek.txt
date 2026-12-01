@@ -1,2 +1,2 @@
-parcalar askerler #1
-tema=a karo dekor ada gok
+parcalar kediler #2
+tema=k karo dekor ada gok
