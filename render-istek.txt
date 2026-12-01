@@ -1,2 +1,2 @@
-karakter_kaykit Barbarian-esya
-Barbarian katman=esya
+karakter_kaykit Barbarian-taban
+Barbarian
