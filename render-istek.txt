@@ -1,2 +1,2 @@
-karakter_kaykit #5
-Rogue_Hooded Rogue Mage Skeleton_Minion Skeleton_Warrior katman=esya
+karakter_kaykit Knight
+Knight katman=esya
