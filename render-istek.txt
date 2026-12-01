@@ -1,2 +1,2 @@
-karakter_kaykit #2
-Rogue_Hooded Rogue Mage Barbarian
+karakter_kaykit #3
+Knight Skeleton_Minion Skeleton_Warrior
