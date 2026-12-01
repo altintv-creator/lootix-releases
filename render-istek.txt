@@ -1,2 +1,2 @@
-karakter_kaykit #4
-Rogue_Hooded Rogue Mage Barbarian Knight Skeleton_Minion Skeleton_Warrior poz=sad
+karakter_kaykit #5
+Rogue_Hooded Rogue Mage Skeleton_Minion Skeleton_Warrior katman=esya
