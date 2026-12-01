@@ -1,2 +1,2 @@
-karakter_kaykit #3
-Knight Skeleton_Minion Skeleton_Warrior
+karakter_kaykit #4
+Rogue_Hooded Rogue Mage Barbarian Knight Skeleton_Minion Skeleton_Warrior poz=sad
